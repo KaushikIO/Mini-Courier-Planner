@@ -1,0 +1,13 @@
+parcel_id,destination,weight,priority,deadline,value
+P01,Market Road,4,3,8,47
+P02,Hill Side,6,5,10,59
+P03,North Park,3,2,12,71
+P04,Hill Side,8,4,14,83
+P05,West End,5,1,16,95
+P06,Lake View,2,3,18,107
+P07,Green Avenue,7,5,20,119
+P08,Lake View,4,2,22,131
+P09,Market Road,6,4,24,143
+P10,Hill Side,3,1,26,155
+P11,North Park,5,3,28,167
+P12,Hill Side,2,5,30,179

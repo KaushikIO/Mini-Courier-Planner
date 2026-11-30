@@ -1,0 +1,49 @@
+location_a,location_b,distance
+Depot,North Park,4
+Depot,Lake View,6
+North Park,Market Road,3
+Lake View,Market Road,2
+Market Road,City Center,5
+City Center,Green Avenue,3
+Green Avenue,Hill Side,4
+Hill Side,West End,2
+West End,Depot,9
+North Park,City Center,7
+Lake View,Green Avenue,6
+City Center,West End,5
+North Park,Green Avenue,8
+Lake View,West End,10
+West End,Airport,5
+Depot,Airport,9
+Airport,Tech Park,9
+Depot,Tech Park,11
+Tech Park,Old Town,2
+Depot,Old Town,13
+Old Town,River Side,9
+Depot,River Side,10
+River Side,University,9
+Depot,University,14
+University,Station,6
+Depot,Station,7
+Station,Industrial Area,3
+Depot,Industrial Area,10
+Industrial Area,Garden Colony,5
+Depot,Garden Colony,11
+Garden Colony,South Gate,7
+Depot,South Gate,16
+South Gate,Museum,8
+Depot,Museum,10
+Museum,Stadium,4
+Depot,Stadium,9
+Stadium,Harbor,2
+Depot,Harbor,11
+Harbor,East Point,4
+Depot,East Point,15
+Depot,Market Road,5
+North Park,City Center,6
+Lake View,Green Avenue,7
+Market Road,Hill Side,8
+City Center,West End,5
+Green Avenue,Airport,6
+Hill Side,Tech Park,7
+West End,Old Town,8

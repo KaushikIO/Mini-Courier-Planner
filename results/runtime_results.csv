@@ -1,0 +1,19 @@
+dataset_size,algorithm,runtime_ms
+50,Merge Sort,3.3786
+50,Insertion Sort,0.7159
+50,Knapsack DP (capacity 100),2.0032
+100,Merge Sort,7.3247
+100,Insertion Sort,1.7599
+100,Knapsack DP (capacity 100),2.5854
+250,Merge Sort,8.7241
+250,Insertion Sort,4.0389
+100,Knapsack DP (capacity 100),1.3729
+500,Merge Sort,16.962
+500,Insertion Sort,15.2588
+100,Knapsack DP (capacity 100),1.3741
+1000,Merge Sort,38.8433
+1000,Insertion Sort,61.8714
+100,Knapsack DP (capacity 100),1.4215
+2000,Merge Sort,81.7235
+2000,Insertion Sort,228.0241
+100,Knapsack DP (capacity 100),1.4701

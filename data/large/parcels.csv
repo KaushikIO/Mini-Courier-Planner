@@ -1,0 +1,61 @@
+parcel_id,destination,weight,priority,deadline,value
+L001,Tech Park,6,2,34,128
+L002,City Center,5,4,34,104
+L003,Stadium,11,5,4,173
+L004,North Park,8,2,28,289
+L005,Station,3,3,45,90
+L006,Market Road,9,3,72,270
+L007,West End,4,2,13,71
+L008,West End,12,5,60,69
+L009,City Center,12,2,46,74
+L010,City Center,10,4,14,84
+L011,Tech Park,8,5,19,209
+L012,Museum,1,4,71,156
+L013,Airport,10,4,55,100
+L014,Station,1,1,10,283
+L015,Lake View,12,3,59,90
+L016,Tech Park,9,5,66,58
+L017,South Gate,12,1,22,182
+L018,Museum,2,1,66,210
+L019,Industrial Area,10,1,11,276
+L020,Green Avenue,1,1,34,75
+L021,Garden Colony,2,4,64,82
+L022,Green Avenue,4,3,30,74
+L023,Hill Side,3,2,7,55
+L024,Airport,11,5,52,243
+L025,South Gate,9,3,17,271
+L026,East Point,7,3,39,177
+L027,Garden Colony,4,1,66,66
+L028,Lake View,1,2,5,76
+L029,City Center,9,2,14,247
+L030,Hill Side,2,4,40,265
+L031,South Gate,9,4,28,249
+L032,Tech Park,5,1,71,195
+L033,River Side,4,3,51,274
+L034,Museum,7,5,72,235
+L035,Tech Park,7,5,43,70
+L036,Tech Park,11,1,22,100
+L037,University,12,1,31,59
+L038,Museum,1,5,19,95
+L039,Tech Park,3,3,11,294
+L040,East Point,10,4,15,183
+L041,Market Road,6,4,4,54
+L042,Garden Colony,12,2,67,237
+L043,Stadium,2,4,4,86
+L044,Lake View,7,2,8,163
+L045,East Point,5,2,15,65
+L046,Lake View,9,4,69,66
+L047,Hill Side,12,4,30,195
+L048,River Side,8,2,28,278
+L049,Harbor,7,5,53,130
+L050,Station,12,1,31,187
+L051,River Side,6,4,28,287
+L052,Museum,6,2,36,211
+L053,Airport,3,3,22,165
+L054,Museum,8,3,42,282
+L055,Airport,12,1,65,64
+L056,Tech Park,5,2,5,181
+L057,Harbor,7,4,70,298
+L058,East Point,7,4,17,255
+L059,Stadium,6,4,66,225
+L060,Hill Side,7,4,58,163

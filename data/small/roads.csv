@@ -1,0 +1,15 @@
+location_a,location_b,distance
+Depot,North Park,4
+Depot,Lake View,6
+North Park,Market Road,3
+Lake View,Market Road,2
+Market Road,City Center,5
+City Center,Green Avenue,3
+Green Avenue,Hill Side,4
+Hill Side,West End,2
+West End,Depot,9
+North Park,City Center,7
+Lake View,Green Avenue,6
+City Center,West End,5
+North Park,Green Avenue,8
+Lake View,West End,10
